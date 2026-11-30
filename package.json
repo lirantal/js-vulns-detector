@@ -1,6 +1,6 @@
 {
   "name": "js-vulns-detector",
-  "version": "0.0.0-development",
+  "version": "1.0.6",
   "description": "Inject JS to the DOM to find vulnerable JavaScript libraries",
   "bin": {
     "js-vulns-detector": "./bin/cli.cjs"
